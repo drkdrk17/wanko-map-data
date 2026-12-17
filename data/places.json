@@ -566,6 +566,38 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-10252232458",
+  "category": "dog_cafe",
+  "name": "Dog Cafe 11",
+  "lat": 34.6371707,
+  "lng": 135.4552663,
+  "address": "大阪府大阪市大正区鶴町二丁目1329",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約200m先に有料駐車場（東洋カーマックス 鶴町第2）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/10252232458",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：東洋カーマックス 鶴町第2）",
+    "url": "https://www.openstreetmap.org/way/1120719495",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府"
+ },
+ {
   "id": "osm-node-10261459539",
   "category": "vet",
   "name": "森小路動物病院",
@@ -788,6 +820,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-10595433537",
+  "category": "dog_cafe",
+  "name": "スワン",
+  "lat": 34.6975228,
+  "lng": 135.5343287,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約130m先に有料駐車場（RESIOS PARK）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/10595433537",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：RESIOS PARK）",
+    "url": "https://www.openstreetmap.org/way/250065855",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-10613389130",
@@ -1526,6 +1591,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-11299261836",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.7785861,
+  "lng": 135.0358064,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約40m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/11299261836",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1219457309",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-11375945296",
   "category": "shop",
   "name": "しみずペットフード",
@@ -1908,6 +2006,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "京都府"
+ },
+ {
+  "id": "osm-node-11707943532",
+  "category": "dog_cafe",
+  "name": "ニューナンバーワン",
+  "lat": 34.7122274,
+  "lng": 135.5078597,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約130m先に有料駐車場（マリンパーク本庄西）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/11707943532",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：マリンパーク本庄西）",
+    "url": "https://www.openstreetmap.org/node/2289965401",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-11710477345",
@@ -2570,6 +2701,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-12103946922",
+  "category": "dog_cafe",
+  "name": "生わんたんらぁめん専門店 赤黄緑",
+  "lat": 34.7920792,
+  "lng": 135.5465126,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約200m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/12103946922",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/710396633",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-12153384714",
@@ -3362,6 +3526,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-12615294408",
+  "category": "dog_cafe",
+  "name": "スワン",
+  "lat": 34.61629,
+  "lng": 135.4792792,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約20m先に有料駐車場（D-Parking）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/12615294408",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：D-Parking）",
+    "url": "https://www.openstreetmap.org/way/1362542523",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-12616089104",
   "category": "vet",
   "name": "レジル動物クリニック",
@@ -3424,6 +3621,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "奈良県"
+ },
+ {
+  "id": "osm-node-12662130280",
+  "category": "dog_cafe",
+  "name": "ワンダーステーキ",
+  "lat": 34.7044855,
+  "lng": 135.5814111,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約200m先に有料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/12662130280",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：有料）",
+    "url": "https://www.openstreetmap.org/way/159608101",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-12692459743",
@@ -4034,6 +4264,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-13030687394",
+  "category": "dog_cafe",
+  "name": "Big わん",
+  "lat": 34.7701652,
+  "lng": 135.4924859,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約170m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/13030687394",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/606571107",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-13039804234",
   "category": "shop",
   "name": "ペットショップ（名称なし）",
@@ -4162,6 +4425,39 @@
   "pref": "兵庫県"
  },
  {
+  "id": "osm-node-13155055534",
+  "category": "dog_cafe",
+  "name": "焼肉ダイニング ワンカルビ有野店",
+  "lat": 34.833718,
+  "lng": 135.2281494,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約20m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/13155055534",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1429396432",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-13227582044",
   "category": "shop",
   "name": "京都金澤養鯉場",
@@ -4192,6 +4488,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "京都府"
+ },
+ {
+  "id": "osm-node-13240208428",
+  "category": "dog_cafe",
+  "name": "クワンチャイ",
+  "lat": 34.6932524,
+  "lng": 135.1900379,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約10m先に有料駐車場（コインパーク）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/13240208428",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：コインパーク）",
+    "url": "https://www.openstreetmap.org/way/959766367",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-13254235096",
@@ -6377,6 +6706,34 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-14307482101",
+  "category": "dog_cafe",
+  "name": "タンタシオンダンジュプラスドッグ",
+  "lat": 35.1334232,
+  "lng": 135.6060438,
+  "address": "京都府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": null
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/14307482101",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "京都府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-14309326543",
   "category": "trimming",
   "name": "ペットサロンララ",
@@ -6410,7 +6767,7 @@
  },
  {
   "id": "osm-node-14309705181",
-  "category": "restaurant",
+  "category": "dog_cafe",
   "name": "ドッグランカフェ 犬猫雑貨 Hana no Mori",
   "lat": 34.6824116,
   "lng": 135.4520244,
@@ -6438,7 +6795,8 @@
   "confidence": "osm",
   "status": "active",
   "missing_since": null,
-  "pref": "大阪府"
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-14318408753",
@@ -6665,6 +7023,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-14418861454",
+  "category": "dog_cafe",
+  "name": "Ba-Ba Dog",
+  "lat": 34.9968306,
+  "lng": 135.7771182,
+  "address": "京都府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約10m先に有料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/14418861454",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：有料）",
+    "url": "https://www.openstreetmap.org/way/575997521",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "京都府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-14429566388",
   "category": "trimming",
   "name": "わんぱーく",
@@ -6791,6 +7182,38 @@
   "status": "active",
   "missing_since": null,
   "pref": "滋賀県"
+ },
+ {
+  "id": "osm-node-1640515020",
+  "category": "dog_cafe",
+  "name": "DOG CAFE SERGE",
+  "lat": 34.6709025,
+  "lng": 135.4884952,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約100m先に有料駐車場（P.ZONE南堀江3丁目）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/1640515020",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：P.ZONE南堀江3丁目）",
+    "url": "https://www.openstreetmap.org/node/441158654",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府"
  },
  {
   "id": "osm-node-1694762194",
@@ -7177,6 +7600,38 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-1937493474",
+  "category": "dog_cafe",
+  "name": "ドッグカフェ ninnananna",
+  "lat": 34.9337487,
+  "lng": 135.8028498,
+  "address": "京都府",
+  "hours": "11:30-17:30",
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約180m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/1937493474",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/1391562332",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "京都府"
+ },
+ {
   "id": "osm-node-1950159794",
   "category": "vet",
   "name": "林家動物診療室",
@@ -7303,6 +7758,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-2157073462",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.703405,
+  "lng": 135.562744,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約120m先に有料駐車場（トラストパーク 鶴見3丁目）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2157073462",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：トラストパーク 鶴見3丁目）",
+    "url": "https://www.openstreetmap.org/way/1131309736",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-2253546457",
@@ -7620,6 +8108,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-2356853533",
+  "category": "dog_cafe",
+  "name": "すわん",
+  "lat": 34.6515048,
+  "lng": 135.5830091,
+  "address": "大阪府",
+  "hours": "Mo-Su,PH 12:00-03:00",
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約20m先に有料駐車場（パークンパーク）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2356853533",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：パークンパーク）",
+    "url": "https://www.openstreetmap.org/way/491305177",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-2366838054",
   "category": "vet",
   "name": "くんくん動物病院",
@@ -7839,6 +8360,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-2548425952",
+  "category": "dog_cafe",
+  "name": "犬猫人",
+  "lat": 35.0059614,
+  "lng": 135.7682398,
+  "address": "京都府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約110m先に有料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2548425952",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：有料）",
+    "url": "https://www.openstreetmap.org/way/553627129",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "京都府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-2552533061",
   "category": "vet",
   "name": "どうぶつ病院えむ",
@@ -7992,6 +8546,72 @@
   "status": "active",
   "missing_since": null,
   "pref": "兵庫県"
+ },
+ {
+  "id": "osm-node-2616090290",
+  "category": "dog_cafe",
+  "name": "スワン",
+  "lat": 34.645235,
+  "lng": 135.512946,
+  "address": "大阪府",
+  "hours": "Su-Th 11:00-21:00; Fr,Sa 11:00-22:00",
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約120m先に無料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2616090290",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/255791215",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
+  "id": "osm-node-2623053474",
+  "category": "dog_cafe",
+  "name": "ワンカルビプラス",
+  "lat": 34.7255271,
+  "lng": 135.7203979,
+  "address": "奈良県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約170m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2623053474",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/396816160",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "奈良県",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-2623366282",
@@ -8853,6 +9473,39 @@
   "pref": "兵庫県"
  },
  {
+  "id": "osm-node-3632409901",
+  "category": "dog_cafe",
+  "name": "ワンカルビ　puls",
+  "lat": 35.0181099,
+  "lng": 135.9477783,
+  "address": "滋賀県草津市山田草津線",
+  "hours": "Mo-Fr 17:00-24:00; Sa,Su 16:00-24:00",
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約210m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3632409901",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/1228234181",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "滋賀県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-3691831371",
   "category": "shop",
   "name": "犬の家",
@@ -8902,6 +9555,38 @@
    {
     "title": "OpenStreetMap（駐車場：無料）",
     "url": "https://www.openstreetmap.org/way/255791215",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-3710181719",
+  "category": "dog_cafe",
+  "name": "dog cafe コフミ",
+  "lat": 34.6480546,
+  "lng": 135.5521242,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約140m先に有料駐車場（タイムズ）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3710181719",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：タイムズ）",
+    "url": "https://www.openstreetmap.org/way/365836976",
     "fetched_at": "2026-12-18"
    }
   ],
@@ -9318,6 +10003,34 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-4111176675",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.8147692,
+  "lng": 134.6766343,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": null
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/4111176675",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-4176611329",
   "category": "shop",
   "name": "griiming studio テール",
@@ -9463,6 +10176,33 @@
    {
     "title": "OpenStreetMap（駐車場：タイムズ）",
     "url": "https://www.openstreetmap.org/way/525191718",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-4224424199",
+  "category": "dog_cafe",
+  "name": "ドッグカフェ",
+  "lat": 34.8533974,
+  "lng": 135.5292982,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": null
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/4224424199",
     "fetched_at": "2026-12-18"
    }
   ],
@@ -9663,6 +10403,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "京都府"
+ },
+ {
+  "id": "osm-node-4450150991",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.702121,
+  "lng": 135.622448,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約80m先に有料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/4450150991",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：有料）",
+    "url": "https://www.openstreetmap.org/way/1548058602",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-4462959902",
@@ -9919,6 +10692,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-4658320289",
+  "category": "dog_cafe",
+  "name": "クワンチャイ",
+  "lat": 34.6896869,
+  "lng": 135.5047291,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約100m先に有料駐車場（三井のリパーク）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/4658320289",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：三井のリパーク）",
+    "url": "https://www.openstreetmap.org/way/233321141",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-4659037778",
@@ -10241,6 +11047,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-4770351125",
+  "category": "dog_cafe",
+  "name": "クワンチャイ",
+  "lat": 34.7272834,
+  "lng": 135.2757722,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約90m先に無料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/4770351125",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/489495833",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-4770939543",
   "category": "trimming",
   "name": "ワンぱつや 実花",
@@ -10271,6 +11110,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "京都府"
+ },
+ {
+  "id": "osm-node-4781225328",
+  "category": "dog_cafe",
+  "name": "ドッグカフェ（名称なし）",
+  "lat": 34.9945809,
+  "lng": 135.7315959,
+  "address": "京都府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約170m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/4781225328",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/157592012",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "京都府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-4787459390",
@@ -11341,6 +12213,71 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-5234337321",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.6734926,
+  "lng": 135.5789759,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約120m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5234337321",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/578714209",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
+  "id": "osm-node-5263333857",
+  "category": "dog_cafe",
+  "name": "Tea House DOGCAFE",
+  "lat": 34.8545834,
+  "lng": 135.6158319,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約30m先に有料駐車場（タイムズ）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5263333857",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：タイムズ）",
+    "url": "https://www.openstreetmap.org/way/311505390",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府"
+ },
+ {
   "id": "osm-node-5269559131",
   "category": "vet",
   "name": "あぶの動物病院",
@@ -11629,6 +12566,72 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-5285527937",
+  "category": "dog_cafe",
+  "name": "ル コワン ディススレ",
+  "lat": 34.8479501,
+  "lng": 135.620097,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約70m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5285527937",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/601354873",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
+  "id": "osm-node-5285527952",
+  "category": "dog_cafe",
+  "name": "ハンバーグ ワン",
+  "lat": 34.8487036,
+  "lng": 135.6240813,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約220m先に有料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5285527952",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：有料）",
+    "url": "https://www.openstreetmap.org/way/442895391",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-5290307007",
   "category": "vet",
   "name": "松岡動物病院",
@@ -11905,6 +12908,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-5295270540",
+  "category": "dog_cafe",
+  "name": "and わんこ",
+  "lat": 34.3605382,
+  "lng": 135.2387214,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約40m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5295270540",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/717833208",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-5295275837",
@@ -12603,6 +13639,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-5308315725",
+  "category": "dog_cafe",
+  "name": "ブルドッグ",
+  "lat": 34.8184364,
+  "lng": 135.5722577,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約280m先に有料駐車場（タイムズ）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5308315725",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：タイムズ）",
+    "url": "https://www.openstreetmap.org/way/601782963",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-5308325326",
   "category": "shop",
   "name": "愛犬の美容室 ジェイワン",
@@ -13073,6 +14142,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-5340447523",
+  "category": "dog_cafe",
+  "name": "ワンカルビ Plus+ 泉大津南店",
+  "lat": 34.4984847,
+  "lng": 135.4068236,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約270m先に有料駐車場（三井のリパーク）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5340447523",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：三井のリパーク）",
+    "url": "https://www.openstreetmap.org/way/1503421259",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-5340537538",
   "category": "shop",
   "name": "P＆C Leon",
@@ -13135,6 +14237,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-5340538230",
+  "category": "dog_cafe",
+  "name": "炭火焼肉 ワンカルビ プラス 泉大津店",
+  "lat": 34.5039489,
+  "lng": 135.4298843,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約80m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5340538230",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/299850030",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-5342472534",
@@ -13260,6 +14395,38 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-5342495341",
+  "category": "dog_cafe",
+  "name": "Dog Cafe Wan-Po",
+  "lat": 34.4672427,
+  "lng": 135.4633385,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約240m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5342495341",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/108212524",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府"
+ },
+ {
   "id": "osm-node-5344496539",
   "category": "vet",
   "name": "青葉はつが野動物病院",
@@ -13317,6 +14484,61 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-5348631221",
+  "category": "dog_cafe",
+  "name": "ドッグカフェ ハイアンドタッチ",
+  "lat": 34.482968,
+  "lng": 135.3850374,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": null
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5348631221",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-5348752058",
+  "category": "dog_cafe",
+  "name": "ワンカルビ プラス 岸和田店",
+  "lat": 34.4712723,
+  "lng": 135.4010771,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": null
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5348752058",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-5348786933",
@@ -13622,6 +14844,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "京都府"
+ },
+ {
+  "id": "osm-node-5362921721",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.4702722,
+  "lng": 135.5649587,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約100m先に有料駐車場（アップルパーク）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5362921721",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：アップルパーク）",
+    "url": "https://www.openstreetmap.org/way/501116046",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-5362923221",
@@ -14210,6 +15465,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-5385239233",
+  "category": "dog_cafe",
+  "name": "クワンザ",
+  "lat": 34.7072366,
+  "lng": 135.463291,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約30m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5385239233",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/407448568",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-5385239251",
@@ -14850,6 +16138,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-5406680634",
+  "category": "dog_cafe",
+  "name": "焼肉ダイニング ワンカルビ",
+  "lat": 34.7262025,
+  "lng": 135.53273,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約180m先に有料駐車場（NBパーキング 旭赤川）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5406680634",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：NBパーキング 旭赤川）",
+    "url": "https://www.openstreetmap.org/way/472048927",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-5406680736",
@@ -15605,6 +16926,39 @@
   "pref": "兵庫県"
  },
  {
+  "id": "osm-node-5479128859",
+  "category": "dog_cafe",
+  "name": "Dog Oasis Coconuts House",
+  "lat": 34.7364181,
+  "lng": 134.8744061,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約90m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5479128859",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1028451941",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-5479128865",
   "category": "vet",
   "name": "あさの動物病院",
@@ -15635,6 +16989,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "兵庫県"
+ },
+ {
+  "id": "osm-node-5479129221",
+  "category": "dog_cafe",
+  "name": "ワンカルビプラス 東加古川店",
+  "lat": 34.7309696,
+  "lng": 134.8789383,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約150m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5479129221",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/1154885848",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-5490029607",
@@ -15942,6 +17329,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-5532246825",
+  "category": "dog_cafe",
+  "name": "ワンカルビ 王寺店",
+  "lat": 34.5957655,
+  "lng": 135.7014917,
+  "address": "奈良県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約280m先に有料駐車場（タイムズ）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5532246825",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：タイムズ）",
+    "url": "https://www.openstreetmap.org/way/1244951272",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "奈良県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-5534847529",
   "category": "vet",
   "name": "はねペットクリニック",
@@ -16134,6 +17554,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-5584078130",
+  "category": "dog_cafe",
+  "name": "ティーワン",
+  "lat": 34.5615698,
+  "lng": 135.4550351,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約60m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5584078130",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1220994544",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-5585888794",
   "category": "shop",
   "name": "Angelino·lulu",
@@ -16164,6 +17617,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-5587674532",
+  "category": "dog_cafe",
+  "name": "ワンカルビプラス 堺西店",
+  "lat": 34.5887901,
+  "lng": 135.472591,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約170m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5587674532",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1507991421",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-5595660921",
@@ -16260,6 +17746,72 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-5630305164",
+  "category": "dog_cafe",
+  "name": "ダブルドルチェアンドカフェ",
+  "lat": 34.6832311,
+  "lng": 135.4899142,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約10m先に有料駐車場（三井のリパーク）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5630305164",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：三井のリパーク）",
+    "url": "https://www.openstreetmap.org/way/633633133",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
+  "id": "osm-node-5634334321",
+  "category": "dog_cafe",
+  "name": "アイスドッグ",
+  "lat": 34.672304,
+  "lng": 135.4980401,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約50m先に有料駐車場（パークフィールド）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5634334321",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：パークフィールド）",
+    "url": "https://www.openstreetmap.org/way/243117179",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-5647945429",
@@ -16855,6 +18407,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-5764911754",
+  "category": "dog_cafe",
+  "name": "ワンカルビ Plus+ 百舌鳥店",
+  "lat": 34.5448779,
+  "lng": 135.48961,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約30m先に有料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5764911754",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：有料）",
+    "url": "https://www.openstreetmap.org/way/1039930366",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-5767833058",
   "category": "vet",
   "name": "マンマ動物病院",
@@ -17323,6 +18908,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "京都府"
+ },
+ {
+  "id": "osm-node-5809731353",
+  "category": "dog_cafe",
+  "name": "FAT DOG STAND",
+  "lat": 34.6735556,
+  "lng": 135.5149708,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約150m先に有料駐車場（ショウワパーク）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5809731353",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：ショウワパーク）",
+    "url": "https://www.openstreetmap.org/way/243499605",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-5814397455",
@@ -17844,6 +19462,39 @@
   "pref": "滋賀県"
  },
  {
+  "id": "osm-node-5850818892",
+  "category": "dog_cafe",
+  "name": "わんさか",
+  "lat": 35.0535105,
+  "lng": 135.9857091,
+  "address": "滋賀県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約180m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5850818892",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1427031467",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "滋賀県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-5850831388",
   "category": "vet",
   "name": "木村獣医科病院",
@@ -18021,6 +19672,34 @@
   "pref": "滋賀県"
  },
  {
+  "id": "osm-node-5855909786",
+  "category": "dog_cafe",
+  "name": "ワンカルビ 守山店",
+  "lat": 35.0484723,
+  "lng": 135.9820677,
+  "address": "滋賀県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": null
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5855909786",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "滋賀県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-5855911385",
   "category": "vet",
   "name": "小松動物病院",
@@ -18075,6 +19754,38 @@
    {
     "title": "OpenStreetMap（駐車場）",
     "url": "https://www.openstreetmap.org/way/473503435",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "滋賀県"
+ },
+ {
+  "id": "osm-node-5860628188",
+  "category": "dog_cafe",
+  "name": "ドッグカフェ ダディー",
+  "lat": 34.9900926,
+  "lng": 135.9255556,
+  "address": "滋賀県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約240m先に有料駐車場（タイムズ）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5860628188",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：タイムズ）",
+    "url": "https://www.openstreetmap.org/way/509352024",
     "fetched_at": "2026-12-18"
    }
   ],
@@ -18270,6 +19981,34 @@
   "status": "active",
   "missing_since": null,
   "pref": "滋賀県"
+ },
+ {
+  "id": "osm-node-5870444290",
+  "category": "dog_cafe",
+  "name": "キッチンブルドッグ",
+  "lat": 34.4896518,
+  "lng": 135.5904348,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": null
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5870444290",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-5872385220",
@@ -19020,6 +20759,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-5928300488",
+  "category": "dog_cafe",
+  "name": "和創ダイニング わんぐり",
+  "lat": 34.7058461,
+  "lng": 135.5985978,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約40m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5928300488",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/827414341",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-5928300591",
   "category": "shop",
   "name": "犬のシャンプー屋 わんこ",
@@ -19082,6 +20854,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-5948010491",
+  "category": "dog_cafe",
+  "name": "ワンカルビ 守口店",
+  "lat": 34.7566693,
+  "lng": 135.5874408,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約240m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5948010491",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1341111520",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-5948020896",
@@ -20073,6 +21878,34 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-6006830574",
+  "category": "dog_cafe",
+  "name": "サーティーワンアイスクリーム",
+  "lat": 34.5896059,
+  "lng": 135.7118018,
+  "address": "奈良県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": null
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6006830574",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "奈良県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-6009340304",
   "category": "vet",
   "name": "ユーアイ動物病院",
@@ -20469,6 +22302,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-6029019889",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.8468556,
+  "lng": 135.7021978,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約200m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6029019889",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1063290305",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-6029019902",
   "category": "vet",
   "name": "山本動物病院",
@@ -20585,6 +22451,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-6029056485",
+  "category": "dog_cafe",
+  "name": "喫茶&パブ ぷらす・わん",
+  "lat": 34.7836503,
+  "lng": 135.6831184,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約80m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6029056485",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1394053034",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-6029087501",
@@ -20969,6 +22868,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-6052253288",
+  "category": "dog_cafe",
+  "name": "カフェ ワンダー",
+  "lat": 34.4044209,
+  "lng": 135.3821349,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約110m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6052253288",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1211977998",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-6052325789",
@@ -21665,6 +23597,34 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-6095285188",
+  "category": "dog_cafe",
+  "name": "ワンカルビプラス 八尾老原店",
+  "lat": 34.6096977,
+  "lng": 135.6045169,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": null
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6095285188",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-6101465398",
@@ -22604,6 +24564,39 @@
   "pref": "奈良県"
  },
  {
+  "id": "osm-node-6283928598",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.6871472,
+  "lng": 135.7529652,
+  "address": "奈良県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約20m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6283928598",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/304171791",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "奈良県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-6283930893",
   "category": "shop",
   "name": "ワンワン美容室 ピッコロ",
@@ -22715,6 +24708,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "奈良県"
+ },
+ {
+  "id": "osm-node-6294682803",
+  "category": "dog_cafe",
+  "name": "喫茶スワン",
+  "lat": 34.7661829,
+  "lng": 135.4091131,
+  "address": "兵庫県",
+  "hours": "Mo-Sa 09:00-19:00",
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約70m先に有料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6294682803",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：有料）",
+    "url": "https://www.openstreetmap.org/way/1329051393",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-6294682816",
@@ -22907,6 +24933,105 @@
   "status": "active",
   "missing_since": null,
   "pref": "兵庫県"
+ },
+ {
+  "id": "osm-node-6311971605",
+  "category": "dog_cafe",
+  "name": "くいもの屋わん",
+  "lat": 34.7544292,
+  "lng": 135.4139983,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約250m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6311971605",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/1085371162",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
+  "id": "osm-node-6324654404",
+  "category": "dog_cafe",
+  "name": "ゼロワンカレー",
+  "lat": 34.6829239,
+  "lng": 135.5122548,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約200m先に有料駐車場（パラカ）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6324654404",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：パラカ）",
+    "url": "https://www.openstreetmap.org/way/239863709",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
+  "id": "osm-node-6325766617",
+  "category": "dog_cafe",
+  "name": "麺とかき氷 ドキャン",
+  "lat": 34.6789482,
+  "lng": 135.5168827,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約50m先に有料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6325766617",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：有料）",
+    "url": "https://www.openstreetmap.org/way/242797925",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-6326729692",
@@ -23116,6 +25241,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-6342537600",
+  "category": "dog_cafe",
+  "name": "ワンカルビ プラス 松原店",
+  "lat": 34.5840358,
+  "lng": 135.5562253,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約270m先に有料駐車場（コインparking）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6342537600",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：コインparking）",
+    "url": "https://www.openstreetmap.org/way/1469411421",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-6342819705",
@@ -23433,6 +25591,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-6364194346",
+  "category": "dog_cafe",
+  "name": "ワンカルビ 河内天美店",
+  "lat": 34.5819814,
+  "lng": 135.5281136,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約30m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6364194346",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/1341929910",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-6364223792",
   "category": "vet",
   "name": "宇野犬ねこ病院",
@@ -23559,6 +25750,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "兵庫県"
+ },
+ {
+  "id": "osm-node-6373303172",
+  "category": "dog_cafe",
+  "name": "くいもの屋わん",
+  "lat": 34.7192605,
+  "lng": 135.4158217,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約280m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6373303172",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/374894358",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-6485918266",
@@ -23719,6 +25943,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-6531772278",
+  "category": "dog_cafe",
+  "name": "犬カフェ COCOMO",
+  "lat": 34.7750318,
+  "lng": 135.5061503,
+  "address": "大阪府",
+  "hours": "Mo,Tu,Th,Fr 13:00-18:00; Sa,Su,PH 11:00-18:00",
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約30m先に有料駐車場（One Park 千里山東1丁目）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6531772278",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：One Park 千里山東1丁目）",
+    "url": "https://www.openstreetmap.org/node/7203185517",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-6533263189",
@@ -24555,6 +26812,38 @@
   "pref": "和歌山県"
  },
  {
+  "id": "osm-node-6822311192",
+  "category": "dog_cafe",
+  "name": "ドッグカフェ DU-O",
+  "lat": 34.716896,
+  "lng": 135.2677041,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約110m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6822311192",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/977483533",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県"
+ },
+ {
   "id": "osm-node-6822311195",
   "category": "shop",
   "name": "おんりーわんこ",
@@ -25352,6 +27641,39 @@
   "pref": "兵庫県"
  },
  {
+  "id": "osm-node-6859872494",
+  "category": "dog_cafe",
+  "name": "Dog & Healing Cafe グリシィヌ",
+  "lat": 34.6650031,
+  "lng": 134.9641265,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約260m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6859872494",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/197175569",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-6859895389",
   "category": "shop",
   "name": "ドッグサロン ココデ",
@@ -25898,6 +28220,39 @@
   "pref": "兵庫県"
  },
  {
+  "id": "osm-node-6872648993",
+  "category": "dog_cafe",
+  "name": "ワンカルビ 朝霧店",
+  "lat": 34.6443325,
+  "lng": 135.0143453,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約20m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6872648993",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/196122255",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-6872648999",
   "category": "vet",
   "name": "松尾動物病院",
@@ -26329,6 +28684,34 @@
   "status": "active",
   "missing_since": null,
   "pref": "京都府"
+ },
+ {
+  "id": "osm-node-6881075789",
+  "category": "dog_cafe",
+  "name": "ページワン",
+  "lat": 34.6465596,
+  "lng": 135.0662556,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": null
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6881075789",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-6881077086",
@@ -27219,6 +29602,39 @@
   "pref": "兵庫県"
  },
  {
+  "id": "osm-node-6908883951",
+  "category": "dog_cafe",
+  "name": "エフワン",
+  "lat": 34.6898222,
+  "lng": 135.5133764,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約10m先に有料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6908883951",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：有料）",
+    "url": "https://www.openstreetmap.org/way/239447139",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-6910784704",
   "category": "shop",
   "name": "ペットサロンカワタ",
@@ -27460,6 +29876,38 @@
    {
     "title": "OpenStreetMap（駐車場：無料）",
     "url": "https://www.openstreetmap.org/way/662325156",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "京都府"
+ },
+ {
+  "id": "osm-node-6986458590",
+  "category": "dog_cafe",
+  "name": "ドッグカフェ タムラ",
+  "lat": 35.3007889,
+  "lng": 135.1234109,
+  "address": "京都府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約170m先に有料駐車場（福知山パーキング）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6986458590",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：福知山パーキング）",
+    "url": "https://www.openstreetmap.org/node/5279750318",
     "fetched_at": "2026-12-18"
    }
   ],
@@ -28356,6 +30804,34 @@
   "pref": "兵庫県"
  },
  {
+  "id": "osm-node-7045903187",
+  "category": "dog_cafe",
+  "name": "DELIDOG & CAFE 99",
+  "lat": 34.7886376,
+  "lng": 135.3267869,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": null
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7045903187",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-7051145207",
   "category": "shop",
   "name": "エル・エル・ピー",
@@ -28708,6 +31184,38 @@
   "pref": "兵庫県"
  },
  {
+  "id": "osm-node-7059392691",
+  "category": "dog_cafe",
+  "name": "れおずかふぇ ドッグカフェ",
+  "lat": 34.7352238,
+  "lng": 135.3377578,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約280m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7059392691",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/581804988",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県"
+ },
+ {
   "id": "osm-node-7062609185",
   "category": "shop",
   "name": "Dog Salon Beate",
@@ -28770,6 +31278,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "兵庫県"
+ },
+ {
+  "id": "osm-node-7081883246",
+  "category": "dog_cafe",
+  "name": "わん",
+  "lat": 34.8284163,
+  "lng": 135.4125477,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約50m先に有料駐車場（タイムズ）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7081883246",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：タイムズ）",
+    "url": "https://www.openstreetmap.org/node/10794772974",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-7081954248",
@@ -29220,6 +31761,39 @@
   "pref": "兵庫県"
  },
  {
+  "id": "osm-node-7103889102",
+  "category": "dog_cafe",
+  "name": "カフェ ドッグイヤー",
+  "lat": 34.7314346,
+  "lng": 135.3138687,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約230m先に有料駐車場（パークマン）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7103889102",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：パークマン）",
+    "url": "https://www.openstreetmap.org/way/934985066",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-7103889117",
   "category": "vet",
   "name": "飯盛動物病院",
@@ -29634,6 +32208,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "兵庫県"
+ },
+ {
+  "id": "osm-node-7140685849",
+  "category": "dog_cafe",
+  "name": "犬カフェ ハール",
+  "lat": 34.7228153,
+  "lng": 135.2949771,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約190m先に有料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7140685849",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：有料）",
+    "url": "https://www.openstreetmap.org/way/720040640",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-7140687914",
@@ -30069,6 +32676,39 @@
   "pref": "和歌山県"
  },
  {
+  "id": "osm-node-7394819837",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.7762979,
+  "lng": 134.8245533,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約100m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7394819837",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/node/8837238215",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-7414624549",
   "category": "trimming",
   "name": "竹奈呂",
@@ -30229,6 +32869,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-7503423547",
+  "category": "dog_cafe",
+  "name": "ワンズ・ハウス",
+  "lat": 34.6784625,
+  "lng": 135.4965522,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約110m先に有料駐車場（新町橋モータープール）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7503423547",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：新町橋モータープール）",
+    "url": "https://www.openstreetmap.org/node/512976985",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-7514142111",
   "category": "vet",
   "name": "サクライ動物病院",
@@ -30332,6 +33005,38 @@
    {
     "title": "OpenStreetMap（駐車場：無料）",
     "url": "https://www.openstreetmap.org/way/815869871",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-7514142289",
+  "category": "dog_cafe",
+  "name": "ドッグカフェ ピエロ",
+  "lat": 34.5637921,
+  "lng": 135.5648209,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約210m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7514142289",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/271386471",
     "fetched_at": "2026-12-18"
    }
   ],
@@ -30691,6 +33396,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-7562198594",
+  "category": "dog_cafe",
+  "name": "ドッグサロン WINK",
+  "lat": 34.5236042,
+  "lng": 135.5399339,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約40m先に有料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7562198594",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：有料）",
+    "url": "https://www.openstreetmap.org/way/1013407248",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-7562209990",
   "category": "vet",
   "name": "じんじん動物病院",
@@ -30984,6 +33722,72 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-node-7602155797",
+  "category": "dog_cafe",
+  "name": "焼肉ナンバーワン 泉北店",
+  "lat": 34.4961727,
+  "lng": 135.4924309,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約140m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7602155797",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/715685733",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
+  "id": "osm-node-7602180386",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.500951,
+  "lng": 135.4878947,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約80m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7602180386",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1035484868",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-7602181889",
@@ -31599,6 +34403,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "兵庫県"
+ },
+ {
+  "id": "osm-node-8288637617",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.7961437,
+  "lng": 135.5778466,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約120m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/8288637617",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1464022474",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-node-837819821",
@@ -32236,6 +35073,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-node-9702057212",
+  "category": "dog_cafe",
+  "name": "お茶わん",
+  "lat": 34.844112,
+  "lng": 134.935395,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約180m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/9702057212",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/1099487966",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-node-9771011310",
   "category": "shop",
   "name": "ロイヤルホームセンター ペット館",
@@ -32679,6 +35549,105 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-way-1007566544",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.4744991,
+  "lng": 135.4672162,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約20m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/1007566544",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1457807282",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
+  "id": "osm-way-1007602305",
+  "category": "dog_cafe",
+  "name": "犬鳴豚本店",
+  "lat": 34.4016917,
+  "lng": 135.3068589,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約30m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/1007602305",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/441869673",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
+  "id": "osm-way-1018942628",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.6326617,
+  "lng": 135.5532562,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約150m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/1018942628",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/520937801",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-way-1025254743",
   "category": "dogrun",
   "name": "ドッグラン（名称なし）",
@@ -33058,6 +36027,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-way-1108303341",
+  "category": "dog_cafe",
+  "name": "ワンカルビ 八尾山城店",
+  "lat": 34.6382057,
+  "lng": 135.5988828,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約230m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/1108303341",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1480979446",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-way-111265817",
   "category": "shop",
   "name": "たかたき観魚園",
@@ -33275,6 +36277,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-way-1218223295",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.4126745,
+  "lng": 135.3019275,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約80m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/1218223295",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1579138603",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-way-1226940198",
@@ -33713,6 +36748,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-way-1367207135",
+  "category": "dog_cafe",
+  "name": "ワンカルビ Plus+ 熊取店",
+  "lat": 34.4066412,
+  "lng": 135.3432361,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約130m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/1367207135",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1017297119",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-way-1373318089",
@@ -34495,6 +37563,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-way-161630728",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.8285838,
+  "lng": 135.4709239,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約30m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/161630728",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/196242887",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-way-161951900",
   "category": "vet",
   "name": "向島動物病院",
@@ -34685,6 +37786,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-way-188855940",
+  "category": "dog_cafe",
+  "name": "ワンカルビ Plus＋",
+  "lat": 34.7325264,
+  "lng": 135.4378332,
+  "address": "兵庫県尼崎市浜1-77",
+  "hours": "Mo-Fr 17:00-24:00; Sa, Su, PH 16:00-24:00; Jan 1 off",
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約50m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/188855940",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/203977434",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-way-197464140",
@@ -35133,6 +38267,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "奈良県"
+ },
+ {
+  "id": "osm-way-206097585",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.7204754,
+  "lng": 135.7700014,
+  "address": "奈良県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約40m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/206097585",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/239194062",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "奈良県",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-way-218990527",
@@ -35861,6 +39028,39 @@
   "pref": "奈良県"
  },
  {
+  "id": "osm-way-342887943",
+  "category": "dog_cafe",
+  "name": "東京風鰻料理 江戸川",
+  "lat": 34.6786532,
+  "lng": 135.8291255,
+  "address": "奈良県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約140m先に有料駐車場（三井のリパーク ならまち第3）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/342887943",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：三井のリパーク ならまち第3）",
+    "url": "https://www.openstreetmap.org/way/347640966",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "奈良県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-way-359834685",
   "category": "vet",
   "name": "やまいり動物病院",
@@ -36304,6 +39504,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-way-425245361",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.8123488,
+  "lng": 135.3713984,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約280m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/425245361",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/1160301334",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-way-425690124",
   "category": "shop",
   "name": "京都魚園",
@@ -36454,6 +39687,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-way-437407180",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.5245285,
+  "lng": 135.7407807,
+  "address": "奈良県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約290m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/437407180",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/585054950",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "奈良県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-way-437772585",
   "category": "vet",
   "name": "よしかわ動物病院",
@@ -36548,6 +39814,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-way-443770261",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.6536912,
+  "lng": 135.5495116,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約270m先に有料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/443770261",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：有料）",
+    "url": "https://www.openstreetmap.org/way/321590295",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-way-459825690",
@@ -36646,6 +39945,72 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-way-465604503",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.8300556,
+  "lng": 135.513424,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約100m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/465604503",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/244517962",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
+  "id": "osm-way-465801455",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.6530415,
+  "lng": 135.4739067,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約40m先に無料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/465801455",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/465801292",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-way-476885122",
   "category": "vet",
   "name": "動物病院（名称なし）",
@@ -36742,6 +40107,39 @@
   "pref": "兵庫県"
  },
  {
+  "id": "osm-way-479632458",
+  "category": "dog_cafe",
+  "name": "焼肉ダイニング ワンカルビ",
+  "lat": 34.9036225,
+  "lng": 135.1910964,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約270m先に無料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/479632458",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/569388673",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-way-479652872",
   "category": "shop",
   "name": "エル",
@@ -36772,6 +40170,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-way-480576598",
+  "category": "dog_cafe",
+  "name": "キッチンブルドッグ",
+  "lat": 34.2318214,
+  "lng": 135.1724299,
+  "address": "和歌山県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約60m先に有料駐車場（和歌山十二番丁パーキング）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/480576598",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：和歌山十二番丁パーキング）",
+    "url": "https://www.openstreetmap.org/way/480563662",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "和歌山県",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-way-481336140",
@@ -37229,6 +40660,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-way-530480296",
+  "category": "dog_cafe",
+  "name": "洋食ダイニング One Scene ワンシーン",
+  "lat": 34.7400396,
+  "lng": 135.3475622,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約230m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/530480296",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/788169773",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-way-541524017",
   "category": "vet",
   "name": "千里桃山台動物病院",
@@ -37675,6 +41139,105 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-way-619598599",
+  "category": "dog_cafe",
+  "name": "パンケーキ＆コーヒー ぽわん",
+  "lat": 35.2969113,
+  "lng": 134.8347702,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約120m先に無料駐車場（竹田まちなか観光駐車場）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/619598599",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：竹田まちなか観光駐車場）",
+    "url": "https://www.openstreetmap.org/way/583414780",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
+  "id": "osm-way-623432908",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.7743479,
+  "lng": 135.5806758,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "unknown",
+   "note": "約30m先に駐車場あり（料金はOSMに情報なし）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/623432908",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場）",
+    "url": "https://www.openstreetmap.org/way/1122827997",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
+ },
+ {
+  "id": "osm-way-626408993",
+  "category": "dog_cafe",
+  "name": "サヤーム・エラワン",
+  "lat": 35.1116454,
+  "lng": 136.1983811,
+  "address": "滋賀県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約40m先に無料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/626408993",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/790379505",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "滋賀県",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-way-631706103",
@@ -38125,6 +41688,39 @@
   "pref": "兵庫県"
  },
  {
+  "id": "osm-way-713275317",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.7805186,
+  "lng": 135.3850026,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約160m先に有料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/713275317",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：有料）",
+    "url": "https://www.openstreetmap.org/way/1425305296",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-way-713382907",
   "category": "shop",
   "name": "ペットショップCOO&RIKU",
@@ -38187,6 +41783,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "兵庫県"
+ },
+ {
+  "id": "osm-way-71506701",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.4989093,
+  "lng": 135.5550986,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約280m先に無料駐車場"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/71506701",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/140089185",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-way-723962609",
@@ -38278,6 +41907,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-way-746610760",
+  "category": "dog_cafe",
+  "name": "ワンカルビ",
+  "lat": 34.7346364,
+  "lng": 135.368305,
+  "address": "兵庫県甲子園口五丁目1618",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "paid",
+   "note": "約40m先に有料駐車場（タイムズ）"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/746610760",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：タイムズ）",
+    "url": "https://www.openstreetmap.org/way/780813163",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-way-749301028",
@@ -38563,6 +42225,39 @@
   "pref": "大阪府"
  },
  {
+  "id": "osm-way-819316812",
+  "category": "dog_cafe",
+  "name": "ワンカルビ 今津店",
+  "lat": 34.7260309,
+  "lng": 135.3493426,
+  "address": "兵庫県",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約140m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/819316812",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/820412767",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "兵庫県",
+  "source_hint": "name_match"
+ },
+ {
   "id": "osm-way-819754873",
   "category": "shop",
   "name": "的形観魚園",
@@ -38652,6 +42347,39 @@
   "status": "active",
   "missing_since": null,
   "pref": "大阪府"
+ },
+ {
+  "id": "osm-way-851872683",
+  "category": "dog_cafe",
+  "name": "ワンカルビ 貝塚店",
+  "lat": 34.4259098,
+  "lng": 135.373961,
+  "address": "大阪府",
+  "hours": null,
+  "event_start": null,
+  "event_end": null,
+  "parking": {
+   "status": "free",
+   "note": "約70m先に無料駐車場・利用者専用"
+  },
+  "sources": [
+   {
+    "title": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/851872683",
+    "fetched_at": "2026-12-18"
+   },
+   {
+    "title": "OpenStreetMap（駐車場：無料）",
+    "url": "https://www.openstreetmap.org/way/851872678",
+    "fetched_at": "2026-12-18"
+   }
+  ],
+  "last_verified": "2026-12-18",
+  "confidence": "osm",
+  "status": "active",
+  "missing_since": null,
+  "pref": "大阪府",
+  "source_hint": "name_match"
  },
  {
   "id": "osm-way-864083878",

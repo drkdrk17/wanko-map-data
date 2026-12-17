@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-18T01:45:06+09:00",
+ "generated_at": "2026-12-18T02:01:25+09:00",
  "stale_prefectures": [],
  "prefectures": {
   "大阪府": {
    "status": "updated",
    "source": "geofabrik",
    "last_updated": "2026-12-18",
-   "count": 616,
+   "count": 683,
    "error": null
   },
   "京都府": {
    "status": "updated",
    "source": "geofabrik",
    "last_updated": "2026-12-18",
-   "count": 124,
+   "count": 130,
    "error": null
   },
   "兵庫県": {
    "status": "updated",
    "source": "geofabrik",
    "last_updated": "2026-12-18",
-   "count": 335,
+   "count": 364,
    "error": null
   },
   "奈良県": {
    "status": "updated",
    "source": "geofabrik",
    "last_updated": "2026-12-18",
-   "count": 54,
+   "count": 61,
    "error": null
   },
   "滋賀県": {
    "status": "updated",
    "source": "geofabrik",
    "last_updated": "2026-12-18",
-   "count": 74,
+   "count": 79,
    "error": null
   },
   "和歌山県": {
    "status": "updated",
    "source": "geofabrik",
    "last_updated": "2026-12-18",
-   "count": 42,
+   "count": 43,
    "error": null
   }
  },
