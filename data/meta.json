@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:56:59+09:00",
+ "generated_at": "2026-12-20T02:08:02+09:00",
  "stale_prefectures": [],
  "prefectures": {
   "大阪府": {
@@ -46,7 +46,7 @@
   }
  },
  "data_dates": {
-  "geofabrik": "2026-12-19T00:20:47+00:00"
+  "geofabrik": "2026-12-19T01:09:35+00:00"
  },
  "attribution": "© OpenStreetMap contributors (ODbL)"
 }
