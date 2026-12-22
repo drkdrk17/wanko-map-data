@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-21T04:34:40+09:00",
+ "generated_at": "2026-12-22T16:38:11+09:00",
  "stale_prefectures": [],
  "prefectures": {
   "大阪府": {
    "status": "updated",
    "source": "geofabrik",
-   "last_updated": "2026-12-21",
+   "last_updated": "2026-12-22",
    "count": 631,
    "error": null
   },
   "京都府": {
    "status": "updated",
    "source": "geofabrik",
-   "last_updated": "2026-12-21",
-   "count": 131,
+   "last_updated": "2026-12-22",
+   "count": 130,
    "error": null
   },
   "兵庫県": {
    "status": "updated",
    "source": "geofabrik",
-   "last_updated": "2026-12-21",
+   "last_updated": "2026-12-22",
    "count": 341,
    "error": null
   },
   "奈良県": {
    "status": "updated",
    "source": "geofabrik",
-   "last_updated": "2026-12-21",
+   "last_updated": "2026-12-22",
    "count": 54,
    "error": null
   },
   "滋賀県": {
    "status": "updated",
    "source": "geofabrik",
-   "last_updated": "2026-12-21",
+   "last_updated": "2026-12-22",
    "count": 75,
    "error": null
   },
   "和歌山県": {
    "status": "updated",
    "source": "geofabrik",
-   "last_updated": "2026-12-21",
+   "last_updated": "2026-12-22",
    "count": 42,
    "error": null
   }
  },
  "data_dates": {
-  "geofabrik": "2026-12-20T00:05:35+00:00"
+  "geofabrik": "2026-12-22T00:04:24+00:00"
  },
  "attribution": "© OpenStreetMap contributors (ODbL)"
 }
